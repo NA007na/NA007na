@@ -1,32 +1,36 @@
 # Hi, I'm Nishanth Anand
 
-I'm an M.Tech student at RV College of Engineering, working towards a career as an AI engineer. My projects so far cover LLM applications and reinforcement learning.
+I'm an M.Tech student at RV College of Engineering, working towards a career as an AI engineer. I build machine learning and LLM projects in Python.
 
-## AI projects
+[Portfolio](https://na007na.github.io) · [LinkedIn](https://www.linkedin.com/in/nishanthanand)
+
+## Projects
 
 ### [AI Resume Reviewer](https://github.com/NA007na/ai-resume-reviewer)
 
-An LLM application that reviews PDF resumes. A web page sends the file to an n8n workflow, which extracts the text, calls Llama 3.3 70B on Groq and returns written feedback.
+Checks a resume against a job description using an LLM. The model must quote the resume for each requirement it marks as met, and claims without a real quote earn no points.
 
-`LLM` `Llama 3.3` `Groq` `n8n` `JavaScript`
+`Python` `FastAPI` `Groq` `Pydantic`
+
+### [Satellite Flood Image Transmission](https://github.com/NA007na/satellite-flood-detection)
+
+Chooses which parts of a radar image to send first over a weak, simulated satellite link, then maps the water with a U-Net.
+
+`Python` `PyTorch` `ONNX Runtime` `NumPy`
 
 ### [Disaster Resilient Network Automation](https://github.com/NA007na/Disaster-Resilient-Network-Automation)
 
-A software-defined network that reroutes traffic around disasters. A Q-learning router learns link costs from measured delay, load and packet loss, so it can avoid links that are damaged but still up.
+Uses Q-learning to move network traffic away from damaged links when a disaster warning arrives. M.Tech coursework, simplified from [the original repository](https://github.com/Gyrusk/Disaster-Resilient-Network-Automation).
 
-In the emulated flood scenario, Q-learning raised delivery of ambulance dispatch traffic from 97.3% to 99.8%.
-
-`Python` `Reinforcement learning` `FastAPI` `SDN`
-
-*M.Tech coursework, simplified from [the original repository](https://github.com/Gyrusk/Disaster-Resilient-Network-Automation).*
+`Python` `FastAPI` `Reinforcement learning`
 
 ### [SmartCanteen AI](https://github.com/NA007na/SmartCanteenAI)
 
 A canteen ordering app that suggests dishes from past orders and the time of day, using a rule-based scoring function.
 
-`TypeScript` `React Native` `Firebase` `Recommendations`
+`TypeScript` `React Native` `Firebase`
 
 ## Tools I've used
 
-- **AI and ML:** Llama 3.3 through the Groq API, n8n, Q-learning, scikit-learn, NumPy
-- **Software:** Python, FastAPI, TypeScript, React Native, Firebase
+- **AI and ML:** PyTorch, ONNX, LLM APIs, Q-learning, scikit-learn, NumPy
+- **Software:** Python, C++, FastAPI, TypeScript, React Native, Docker, Git
